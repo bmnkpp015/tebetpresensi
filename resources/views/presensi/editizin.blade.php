@@ -128,9 +128,15 @@
                         </option>
 
                         <option
+                            value="masuk_terlambar"
+                            {{ $dataizin->status == 'masuk_terlambat' ? 'selected' : '' }}>
+                            Izin Masuk Terlambat
+                        </option>
+
+                        <option
                             value="pulang_lebih_awal"
                             {{ $dataizin->status == 'pulang_lebih_awal' ? 'selected' : '' }}>
-                            Izin Lupa Pulang Lebih Awal
+                            Izin Pulang Lebih Awal
                         </option>
 
                         <option
