@@ -100,8 +100,12 @@
                             Izin Lupa Absen Pulang
                         </option>
 
+                        <option value="masuk_terlambat">
+                            Izin Masuk Terlambat
+                        </option>
+                        
                         <option value="pulang_lebih_awal">
-                            Izin Lupa Pulang Lebih Awal
+                            Izin Pulang Lebih Awal
                         </option>
 
                         <option value="sakit">
